@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amalo Credit - Impact</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f8f8f8; color: #333; line-height: 1.6; }
+
+    /* Header */
+    .header { background: #fff; padding: 1rem 0; border-bottom: 2px solid #eee; position: sticky; top: 0; z-index: 1000; }
+    .header .container { display: flex; justify-content: space-between; align-items: center; width: 90%; margin: auto; }
+    .logo { font-size: 1.5rem; font-weight: bold; color: #ff7a00; }
+    .nav-links { display: flex; list-style: none; gap: 20px; }
+    .nav-links a { text-decoration: none; color: #333; font-weight: 500; transition: color 0.3s; }
+    .nav-links a:hover, .nav-links .active { color: #ff7a00; }
+
+    /* Hero */
+    .hero { background: linear-gradient(to right, rgba(255,122,0,0.8), rgba(50,50,50,0.8)), url('hero-bg.jpg') center/cover no-repeat; color: #fff; padding: 5rem 1rem; text-align: center; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.2rem; color: #eee; }
+
+    /* Stories Slider */
+    .story-slider { overflow: hidden; position: relative; width: 100%; margin: 3rem 0; }
+    .story-track { display: flex; gap: 1.5rem; animation: slideStories 25s linear infinite; }
+    .story-card { flex: 0 0 300px; background: #fff; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+    .story-card:hover { transform: translateY(-6px); box-shadow: 0 6px 15px rgba(0,0,0,0.15); }
+    @keyframes slideStories { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* Map Section */
+    .map-impact { padding: 4rem 1rem; background: #fff; }
+    .map-impact h2 { text-align: center; color: #ff7a00; margin-bottom: 2rem; }
+    .map-container { position: relative; display: inline-block; max-width: 500px; }
+    .map-container img { width: 100%; border-radius: 10px; }
+    .map-pin { position: absolute; transform: translate(-50%, -50%); background: #ff7a00; color: #fff; padding: 5px 8px; border-radius: 50%; font-size: 0.8rem; white-space: nowrap; }
+
+    /* CTA */
+    .cta { text-align: center; margin: 3rem 0; }
+    .btn { display: inline-block; background: #ff7a00; color: #fff; padding: 0.75rem 1.5rem; border-radius: 5px; text-decoration: none; transition: 0.3s; }
+    .btn:hover { background: #333; }
+
+    /* Footer */
+    .footer { background: #222; color: #eee; padding: 40px 20px 20px; margin-top: 60px; }
+    .footer__container { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; max-width: 1100px; margin: 0 auto; }
+    .footer h3, .footer h4 { color: #ff7f11; margin-bottom: 12px; }
+    .footer__links ul { list-style: none; padding: 0; }
+    .footer__links ul li { margin: 8px 0; }
+    .footer__links a { color: #eee; text-decoration: none; transition: color 0.3s ease; }
+    .footer__links a:hover { color: #ff7f11; }
+    .footer__bottom { border-top: 1px solid #444; margin-top: 30px; padding-top: 15px; text-align: center; font-size: 0.9rem; color: #aaa; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">Amalo Credit</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="impact.html" class="active">Impact</a></li>
+        <li><a href="apply.html">Apply</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Our Impact in Uganda</h1>
+    <p>See how Amalo Credit is transforming lives and businesses across the country.</p>
+  </section>
+
+  <!-- Impact Stories -->
+  <section>
+    <div class="story-slider">
+      <div class="story-track">
+        <div class="story-card">
+          <h3>Sarah’s Retail Shop</h3>
+          <p>Sarah used a UGX 150,000 loan to restock her shop. Within 2 months, her revenue grew by 60%.</p>
+        </div>
+        <div class="story-card">
+          <h3>John’s Agro Business</h3>
+          <p>John expanded his farm with UGX 200,000. He hired more workers and increased production.</p>
+        </div>
+        <div class="story-card">
+          <h3>Amina’s Tailoring</h3>
+          <p>Amina bought new sewing machines. She now fulfills more orders and employs two assistants.</p>
+        </div>
+        <div class="story-card">
+          <h3>Peter’s Boda Boda</h3>
+          <p>With a UGX 300,000 loan, Peter purchased a motorcycle. His income doubled within months.</p>
+        </div>
+        <div class="story-card">
+          <h3>Grace’s Bakery</h3>
+          <p>Grace upgraded her bakery equipment. She now serves more customers daily and expanded to catering.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-impact">
+    <h2>Where We Make Impact</h2>
+    <div style="text-align:center;">
+      <div class="map-container">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Uganda_location_map.svg" alt="Uganda Map">
+        <div class="map-pin" style="top:55%; left:48%;">Kampala</div>
+        <div class="map-pin" style="top:20%; left:45%; background:#333;">Gulu</div>
+        <div class="map-pin" style="top:75%; left:30%; background:#444;">Mbarara</div>
+        <div class="map-pin" style="top:50%; left:70%; background:#666;">Jinja</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <a href="apply.html" class="btn">Apply for a Loan</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__about">
+        <h3>Amalo Credit</h3>
+        <p>We empower Ugandan entrepreneurs and families with accessible credit solutions that create lasting impact.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>Contact Us</h4>
+        <p>Email: info@amalocredit.com</p>
+        <p>Phone: +256 784 543 331</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> Amalo Credit. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    // Auto year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+
